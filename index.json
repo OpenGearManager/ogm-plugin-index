@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "id": "logitech",
+      "name": "Logitech (HID++)",
+      "description": "Logitech HID++ 2.0 mice, keyboards and headsets, on a cable, Bluetooth or a receiver: whatever the device reports it can do",
+      "repository": "https://github.com/OpenGearManager/ogm-plugin-logitech",
+      "platforms": ["linux-x86_64", "windows-x86_64"],
+      "usb_ids": ["046d"],
+      "categories": ["mouse", "keyboard", "headset"]
+    },
+    {
+      "id": "mixer",
+      "name": "Audio mixer",
+      "description": "Channels with their own volume, equalizer and output devices (PipeWire)",
+      "repository": "https://github.com/OpenGearManager/ogm-plugin-mixer",
+      "platforms": ["linux-x86_64"],
+      "usb_ids": [],
+      "categories": ["audio"]
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA GPU",
+      "description": "NVIDIA GPU monitoring, tuning and fan control via NVML",
+      "repository": "https://github.com/OpenGearManager/ogm-plugin-nvidia",
+      "platforms": ["linux-x86_64", "windows-x86_64"],
+      "usb_ids": [],
+      "categories": ["gpu"]
+    },
+    {
+      "id": "steelseries",
+      "name": "SteelSeries Arctis",
+      "description": "Arctis headsets (Nova Pro Wireless, Nova 7 / 5 / 3 Wireless, Nova 3, Arctis 9, 7+, 7, Pro, Pro Wireless, 1 Wireless): sidetone, microphone, EQ, battery, ChatMix",
+      "repository": "https://github.com/OpenGearManager/ogm-plugin-steelseries",
+      "platforms": ["linux-x86_64", "windows-x86_64"],
+      "usb_ids": [
+        "1038:1252", "1038:1260", "1038:1280", "1038:1290", "1038:12ad", "1038:12b3", "1038:12b6", "1038:12c2",
+        "1038:12c4", "1038:12d5", "1038:12d7", "1038:12e0", "1038:12e5", "1038:12ec", "1038:2202", "1038:2206",
+        "1038:220a", "1038:220e", "1038:2212", "1038:2216", "1038:2232", "1038:2236", "1038:223a", "1038:2253",
+        "1038:2258", "1038:2269", "1038:226d", "1038:227a", "1038:227e", "1038:2298", "1038:229e", "1038:22a1",
+        "1038:22a4", "1038:22a5", "1038:22a7", "1038:22a9", "1038:22ad"
+      ],
+      "categories": ["headset"]
+    },
+    {
+      "id": "streamdeck",
+      "name": "Elgato Stream Deck",
+      "description": "Stream Decks (Classic, MK.2, XL, Mini, Neo, +, + XL, Pedal, Modules): key images, dials, touch strip, brightness",
+      "repository": "https://github.com/OpenGearManager/ogm-plugin-streamdeck",
+      "platforms": ["linux-x86_64", "windows-x86_64"],
+      "usb_ids": ["0fd9"],
+      "categories": ["macropad"]
+    }
+  ]
+}
